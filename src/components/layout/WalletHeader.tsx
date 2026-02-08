@@ -27,44 +27,30 @@ export function WalletHeader() {
           </div>
         </div>
 
-        {/* Enhanced Trust Strip - Single Row with Animations */}
+        {/* Enhanced Trust Strip - Single Row with Pill Designs */}
         <div className="w-full px-1 pt-6 border-t border-white/20">
-          <div className="flex items-center justify-between gap-1 overflow-x-auto no-scrollbar py-2">
-            <div className="flex flex-col items-center gap-2 text-white min-w-[70px] group">
-              <div className="h-9 w-9 rounded-xl bg-white/30 flex items-center justify-center border border-white/40 shadow-sm backdrop-blur-md transition-transform group-hover:scale-110">
-                <Lock className="h-4 w-4 animate-pulse" />
-              </div>
-              <div className="flex flex-col items-center">
-                <span className="text-[8px] font-black uppercase tracking-[0.1em]">Secure</span>
-              </div>
+          <div className="flex items-center gap-3 overflow-x-auto no-scrollbar py-2">
+            <div className="flex items-center gap-2 bg-white/20 backdrop-blur-md rounded-2xl px-4 py-2.5 border border-white/30 shadow-sm transition-all hover:scale-105 active:scale-95 group shrink-0">
+              <Lock className="h-4 w-4 text-white animate-pulse" />
+              <span className="text-[10px] font-black text-white uppercase tracking-widest">Secure</span>
             </div>
             
-            <div className="flex flex-col items-center gap-2 text-white min-w-[70px] group">
-              <div className="h-9 w-9 rounded-xl bg-white/30 flex items-center justify-center border border-white/40 shadow-sm backdrop-blur-md transition-transform group-hover:scale-110 relative">
+            <div className="flex items-center gap-2 bg-white/20 backdrop-blur-md rounded-2xl px-4 py-2.5 border border-white/30 shadow-sm transition-all hover:scale-105 active:scale-95 group shrink-0 relative">
+              <div className="relative">
                 <Video className="h-4 w-4 text-red-400 fill-red-400/20" />
-                <div className="absolute top-1 right-1 h-1.5 w-1.5 bg-red-500 rounded-full animate-ping" />
+                <div className="absolute -top-1 -right-1 h-2 w-2 bg-red-500 rounded-full animate-ping" />
               </div>
-              <div className="flex flex-col items-center">
-                <span className="text-[8px] font-black uppercase tracking-[0.1em]">Live</span>
-              </div>
+              <span className="text-[10px] font-black text-white uppercase tracking-widest">Live</span>
             </div>
 
-            <div className="flex flex-col items-center gap-2 text-white min-w-[70px] group">
-              <div className="h-9 w-9 rounded-xl bg-white/30 flex items-center justify-center border border-white/40 shadow-sm backdrop-blur-md transition-transform group-hover:scale-110">
-                <Shield className="h-4 w-4 animate-bounce duration-[2000ms]" />
-              </div>
-              <div className="flex flex-col items-center">
-                <span className="text-[8px] font-black uppercase tracking-[0.1em]">KYC</span>
-              </div>
+            <div className="flex items-center gap-2 bg-white/20 backdrop-blur-md rounded-2xl px-4 py-2.5 border border-white/30 shadow-sm transition-all hover:scale-105 active:scale-95 group shrink-0">
+              <Shield className="h-4 w-4 text-white animate-bounce duration-[2000ms]" />
+              <span className="text-[10px] font-black text-white uppercase tracking-widest">KYC</span>
             </div>
 
-            <div className="flex flex-col items-center gap-2 text-white min-w-[70px] group">
-              <div className="h-9 w-9 rounded-xl bg-white/30 flex items-center justify-center border border-white/40 shadow-sm backdrop-blur-md transition-transform group-hover:scale-110">
-                <FileText className="h-4 w-4" />
-              </div>
-              <div className="flex flex-col items-center">
-                <span className="text-[8px] font-black uppercase tracking-[0.1em]">Licensed</span>
-              </div>
+            <div className="flex items-center gap-2 bg-white/20 backdrop-blur-md rounded-2xl px-4 py-2.5 border border-white/30 shadow-sm transition-all hover:scale-105 active:scale-95 group shrink-0">
+              <FileText className="h-4 w-4 text-white animate-pulse" />
+              <span className="text-[10px] font-black text-white uppercase tracking-widest">Licensed</span>
             </div>
           </div>
         </div>
