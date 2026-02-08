@@ -1,0 +1,76 @@
+import { BottomNav } from "@/components/layout/BottomNav";
+import { User, ShieldCheck, History, ChevronRight, Settings, LogOut, Info, Lock } from "lucide-react";
+import { Badge } from "@/components/ui/badge";
+import { Button } from "@/components/ui/button";
+
+export default function ProfilePage() {
+  const profileItems = [
+    { icon: User, label: "Personal Information", extra: "Verified" },
+    { icon: ShieldCheck, label: "KYC Verification", extra: "Completed", isSuccess: true },
+    { icon: History, label: "Transaction History" },
+    { icon: History, label: "Ticket History" },
+    { icon: Lock, label: "Security Settings" },
+    { icon: Settings, label: "Spending Limits" },
+    { icon: Info, label: "Help & Support" },
+  ];
+
+  return (
+    <main className="min-h-screen bg-background p-4 pb-24">
+      <div className="flex items-center justify-between mb-8 pt-4">
+        <h1 className="text-2xl font-bold">Profile</h1>
+        <Button variant="ghost" size="icon">
+          <Settings className="h-5 w-5" />
+        </Button>
+      </div>
+
+      <div className="bg-white rounded-3xl p-6 border border-border/50 shadow-sm flex items-center gap-4 mb-8">
+        <div className="h-16 w-16 rounded-2xl bg-primary/10 flex items-center justify-center border-2 border-primary/20">
+          <User className="h-8 w-8 text-primary" />
+        </div>
+        <div>
+          <h2 className="text-lg font-bold">Ahmad Khan</h2>
+          <p className="text-xs text-muted-foreground mb-1">ahmad.khan@email.com</p>
+          <Badge className="bg-primary/10 text-primary border-0 text-[10px] uppercase font-bold tracking-widest">
+            VIP Level 2
+          </Badge>
+        </div>
+      </div>
+
+      <div className="space-y-2">
+        {profileItems.map((item, idx) => (
+          <button
+            key={idx}
+            className="w-full flex items-center justify-between p-4 bg-white rounded-2xl border border-border/50 transition-all hover:bg-slate-50 active:scale-[0.98]"
+          >
+            <div className="flex items-center gap-3">
+              <div className="h-10 w-10 bg-slate-50 rounded-xl flex items-center justify-center">
+                <item.icon className="h-5 w-5 text-muted-foreground" />
+              </div>
+              <span className="font-semibold text-sm">{item.label}</span>
+            </div>
+            <div className="flex items-center gap-2">
+              {item.extra && (
+                <span className={`text-[10px] font-bold uppercase tracking-wider ${item.isSuccess ? 'text-primary' : 'text-muted-foreground'}`}>
+                  {item.extra}
+                </span>
+              )}
+              <ChevronRight className="h-4 w-4 text-muted-foreground/50" />
+            </div>
+          </button>
+        ))}
+      </div>
+
+      <div className="mt-8 space-y-4">
+        <Button variant="destructive" className="w-full h-12 rounded-2xl flex gap-2 font-bold shadow-lg shadow-destructive/10">
+          <LogOut className="h-4 w-4" />
+          Logout Account
+        </Button>
+        <p className="text-center text-[10px] text-muted-foreground uppercase tracking-widest font-bold">
+          NOK Lottery App v1.0.4 (Secure)
+        </p>
+      </div>
+
+      <BottomNav />
+    </main>
+  );
+}
