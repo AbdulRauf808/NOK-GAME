@@ -6,6 +6,7 @@ import {BottomNav} from '@/components/layout/BottomNav';
 import {AboutSection} from '@/components/lottery/AboutSection';
 import {LiveActivityFeed} from '@/components/lottery/LiveActivityFeed';
 import {DrawArchive} from '@/components/lottery/DrawArchive';
+import {FounderVision} from '@/components/lottery/FounderVision';
 
 export default function Home() {
   return (
@@ -31,6 +32,8 @@ export default function Home() {
         </div>
 
         <DrawArchive />
+
+        <FounderVision />
 
         <AboutSection />
       </div>
