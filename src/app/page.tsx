@@ -8,6 +8,7 @@ import {LiveActivityFeed} from '@/components/lottery/LiveActivityFeed';
 import {DrawArchive} from '@/components/lottery/DrawArchive';
 import {FounderVision} from '@/components/lottery/FounderVision';
 import {StatsCounter} from '@/components/lottery/StatsCounter';
+import {Footer} from '@/components/layout/Footer';
 
 export default function Home() {
   return (
@@ -39,6 +40,8 @@ export default function Home() {
         <FounderVision />
 
         <AboutSection />
+
+        <Footer />
       </div>
 
       <BottomNav />

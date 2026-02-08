@@ -2,6 +2,7 @@ import { BottomNav } from "@/components/layout/BottomNav";
 import { User, ShieldCheck, History, ChevronRight, Settings, LogOut, Info, Lock, Star } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
+import { Footer } from "@/components/layout/Footer";
 import Link from "next/link";
 
 export default function ProfilePage() {
@@ -80,10 +81,13 @@ export default function ProfilePage() {
           <LogOut className="h-4 w-4" />
           Logout Account
         </Button>
-        <p className="text-center text-[10px] text-muted-foreground uppercase tracking-widest font-bold">
-          NOK Game App v1.0.4 (Secure)
-        </p>
       </div>
+
+      <Footer />
+
+      <p className="text-center text-[10px] text-muted-foreground uppercase tracking-widest font-normal mb-8">
+        NOK Game App v1.0.4 (Secure)
+      </p>
 
       <BottomNav />
     </main>
