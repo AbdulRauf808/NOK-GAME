@@ -4,6 +4,7 @@ import {CategoryGrid} from '@/components/lottery/CategoryGrid';
 import {GameList} from '@/components/lottery/GameList';
 import {BottomNav} from '@/components/layout/BottomNav';
 import {AboutSection} from '@/components/lottery/AboutSection';
+import {LiveActivityFeed} from '@/components/lottery/LiveActivityFeed';
 
 export default function Home() {
   return (
@@ -12,6 +13,8 @@ export default function Home() {
       
       <div className="px-4 space-y-8 mt-20">
         <WinnerCarousel />
+        
+        <LiveActivityFeed />
         
         <div className="space-y-3">
           <h2 className="text-lg font-bold px-1 text-foreground">Quick Categories</h2>
