@@ -37,7 +37,7 @@ export function LotteryCard({ id, title, price, progress, image }: LotteryCardPr
           <div className="flex justify-between items-end mb-2">
             <div>
               <p className="text-muted-foreground text-[10px] uppercase font-bold tracking-widest">Entry Price</p>
-              <h3 className="text-xl font-bold text-foreground">Rs. {price.toLocaleString()}</h3>
+              <h3 className="text-xl font-bold text-foreground">${price.toFixed(2)}</h3>
             </div>
             <div className="text-right">
               <span className="text-xs font-bold text-primary">{progress}% Full</span>

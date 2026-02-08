@@ -25,8 +25,8 @@ export function PaymentSheet({ isOpen, onClose, lotteryTitle, price }: PaymentSh
   const { toast } = useToast();
 
   const handleConfirm = () => {
-    // If high value, trigger OTP. Let's say high value is > 1000
-    if (price >= 1000) {
+    // If high value, trigger OTP. Let's say high value is > $100
+    if (price >= 100) {
       setStep('otp');
     } else {
       processPayment();
@@ -64,7 +64,7 @@ export function PaymentSheet({ isOpen, onClose, lotteryTitle, price }: PaymentSh
                 </div>
                 <div>
                   <p className="text-[10px] text-muted-foreground uppercase font-bold">Wallet Balance</p>
-                  <p className="font-bold">Rs. 12,450.00</p>
+                  <p className="font-bold">$124.50</p>
                 </div>
               </div>
               <p className="text-primary font-bold">Available</p>
@@ -77,11 +77,11 @@ export function PaymentSheet({ isOpen, onClose, lotteryTitle, price }: PaymentSh
               </div>
               <div className="flex justify-between items-center px-1">
                 <span className="text-muted-foreground">Amount:</span>
-                <span className="text-lg font-bold">Rs. {price.toLocaleString()}</span>
+                <span className="text-lg font-bold">${price.toFixed(2)}</span>
               </div>
               <div className="flex justify-between items-center px-1 border-t pt-4">
                 <span className="font-bold">Total Deduction:</span>
-                <span className="text-xl font-bold text-primary">Rs. {price.toLocaleString()}</span>
+                <span className="text-xl font-bold text-primary">${price.toFixed(2)}</span>
               </div>
             </div>
 
@@ -104,7 +104,7 @@ export function PaymentSheet({ isOpen, onClose, lotteryTitle, price }: PaymentSh
               <SheetTitle className="text-xl font-bold">High Value Verification</SheetTitle>
             </SheetHeader>
             <p className="text-muted-foreground text-center px-4">
-              Enter the 6-digit code sent to your registered mobile number for secure payment of Rs. {price.toLocaleString()}.
+              Enter the 6-digit code sent to your registered mobile number for secure payment of ${price.toFixed(2)}.
             </p>
             
             <div className="flex justify-center">

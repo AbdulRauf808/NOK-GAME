@@ -4,7 +4,7 @@ import {Toaster} from '@/components/ui/toaster';
 
 export const metadata: Metadata = {
   title: 'NOK - Lottery Wallet',
-  description: 'Secure. Financial. Trustworthy. The modern Pakistani lottery experience.',
+  description: 'Secure. Financial. Trustworthy. The modern USA lottery experience.',
 };
 
 export default function RootLayout({

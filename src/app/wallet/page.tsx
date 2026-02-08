@@ -4,10 +4,10 @@ import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 
 const transactions = [
-  { id: 1, type: 'Credit', amount: 5000, date: 'Feb 24, 2025', desc: 'Wallet Topup' },
-  { id: 2, type: 'Debit', amount: 500, date: 'Feb 23, 2025', desc: 'Ticket: Sport Bike Draw' },
-  { id: 3, type: 'Debit', amount: 250, date: 'Feb 21, 2025', desc: 'Ticket: Gaming Laptop' },
-  { id: 4, type: 'Credit', amount: 100, date: 'Feb 20, 2025', desc: 'Referral Bonus' },
+  { id: 1, type: 'Credit', amount: 50.00, date: 'Feb 24, 2025', desc: 'Wallet Topup' },
+  { id: 2, type: 'Debit', amount: 5.00, date: 'Feb 23, 2025', desc: 'Ticket: Sport Bike Draw' },
+  { id: 3, type: 'Debit', amount: 10.00, date: 'Feb 21, 2025', desc: 'Ticket: Gaming Laptop' },
+  { id: 4, type: 'Credit', amount: 2.00, date: 'Feb 20, 2025', desc: 'Referral Bonus' },
 ];
 
 export default function WalletPage() {
@@ -20,7 +20,7 @@ export default function WalletPage() {
           <History className="h-32 w-32" />
         </div>
         <p className="text-primary-foreground/70 text-sm font-medium uppercase tracking-widest mb-1">Available Balance</p>
-        <h2 className="text-4xl font-black mb-6">Rs. 12,450.00</h2>
+        <h2 className="text-4xl font-black mb-6">$124.50</h2>
         
         <div className="grid grid-cols-2 gap-3">
           <Button className="bg-white text-primary hover:bg-white/90 rounded-2xl h-12 font-bold flex gap-2">
@@ -54,7 +54,7 @@ export default function WalletPage() {
               </div>
             </div>
             <p className={`font-bold ${tx.type === 'Credit' ? 'text-primary' : 'text-foreground'}`}>
-              {tx.type === 'Credit' ? '+' : '-'} Rs. {tx.amount.toLocaleString()}
+              {tx.type === 'Credit' ? '+' : '-'} ${tx.amount.toFixed(2)}
             </p>
           </div>
         ))}

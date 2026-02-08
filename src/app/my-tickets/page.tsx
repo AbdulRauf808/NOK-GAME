@@ -34,7 +34,7 @@ export default function MyTicketsPage() {
                 </div>
                 <div className="text-right">
                   <p className="text-[10px] text-muted-foreground uppercase font-bold">Price</p>
-                  <p className="font-bold">Rs. 500</p>
+                  <p className="font-bold">$5.00</p>
                 </div>
               </div>
 

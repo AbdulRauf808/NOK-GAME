@@ -20,10 +20,10 @@ export function WalletHeader() {
         <div className="flex justify-between items-center">
           <div>
             <p className="text-muted-foreground text-xs font-medium uppercase tracking-wider">Total Balance</p>
-            <h2 className="text-2xl font-bold text-foreground">Rs. 12,450.00</h2>
+            <h2 className="text-2xl font-bold text-foreground">$124.50</h2>
           </div>
           <div className="h-10 w-10 bg-primary/10 rounded-full flex items-center justify-center">
-            <span className="text-primary font-bold text-sm">NOK</span>
+            <span className="text-primary font-bold text-sm">USD</span>
           </div>
         </div>
 
