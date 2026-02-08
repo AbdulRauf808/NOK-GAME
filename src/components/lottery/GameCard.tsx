@@ -1,3 +1,4 @@
+
 "use client"
 
 import { Progress } from "@/components/ui/progress"
@@ -5,6 +6,7 @@ import { Button } from "@/components/ui/button"
 import Image from "next/image"
 import { PaymentSheet } from "./PaymentSheet"
 import { useState } from "react"
+import { PlaceHolderImages } from "@/lib/placeholder-images"
 
 interface GameCardProps {
   id: string;
@@ -12,11 +14,13 @@ interface GameCardProps {
   price: number;
   progress: number;
   image: string;
+  prizeId?: string;
 }
 
-export function GameCard({ id, title, price, progress, image }: GameCardProps) {
+export function GameCard({ id, title, price, progress, image, prizeId }: GameCardProps) {
   const [isSheetOpen, setIsSheetOpen] = useState(false);
   const remaining = 100 - progress;
+  const hint = PlaceHolderImages.find(img => img.id === prizeId)?.imageHint || "prize";
 
   return (
     <div className="bg-white rounded-2xl overflow-hidden border border-border/50 shadow-sm flex flex-col h-full transition-all hover:shadow-md">
@@ -26,6 +30,7 @@ export function GameCard({ id, title, price, progress, image }: GameCardProps) {
           alt={title}
           fill
           className="object-cover"
+          data-ai-hint={hint}
         />
         <div className="absolute top-3 right-3 bg-primary text-white text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-wider shadow-lg">
           Live

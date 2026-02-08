@@ -23,6 +23,48 @@
       "description": "Happy winner with prize certificate",
       "imageUrl": "https://images.unsplash.com/photo-1502685104226-ee32379fefbe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8aGFwcHklMjBwZXJzb258ZW58MHx8fHwxNzcwNTM4MjEyfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "happy person"
+    },
+    {
+      "id": "prize-phone",
+      "description": "iPhone 15 Pro Max",
+      "imageUrl": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzbWFydHBob25lfGVufDB8fHx8MTc3MDQ4MTE2M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "smartphone"
+    },
+    {
+      "id": "prize-watch",
+      "description": "Smart Watch Ultra 2",
+      "imageUrl": "https://images.unsplash.com/photo-1725137801173-1698d4cca0cd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c21hcnR3YXRjaHxlbnwwfHx8fDE3NzA1NzIzODB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "smartwatch"
+    },
+    {
+      "id": "prize-scooter",
+      "description": "Electric Scooter",
+      "imageUrl": "https://images.unsplash.com/photo-1519750292352-c9fc17322ed7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzY29vdGVyfGVufDB8fHx8MTc3MDU0NDU4NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "scooter"
+    },
+    {
+      "id": "prize-mystery",
+      "description": "Mystery Tech Bundle",
+      "imageUrl": "https://images.unsplash.com/photo-1599989608945-78daa3364b1e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxteXN0ZXJ5JTIwZ2lmdHxlbnwwfHx8fDE3NzA1ODUxNTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mystery gift"
+    },
+    {
+      "id": "prize-audio",
+      "description": "Noise Cancelling Headphones",
+      "imageUrl": "https://images.unsplash.com/photo-1577174881658-0f30ed549adc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8aGVhZHBob25lc3xlbnwwfHx8fDE3NzA1ODMxNTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "headphones"
+    },
+    {
+      "id": "prize-vr",
+      "description": "Next-Gen VR Headset",
+      "imageUrl": "https://images.unsplash.com/photo-1535223289827-42f1e9919769?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx2ciUyMGdvZ2dsZXN8ZW58MHx8fHwxNzcwNTg1MTU1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "vr goggles"
+    },
+    {
+      "id": "prize-tv",
+      "description": "75 inch 4K OLED TV",
+      "imageUrl": "https://images.unsplash.com/photo-1601944177325-f8867652837f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c21hcnQlMjB0dnxlbnwwfHx8fDE3NzA1ODUxNTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "smart tv"
     }
   ]
 }
