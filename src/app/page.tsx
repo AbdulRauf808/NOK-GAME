@@ -13,7 +13,7 @@ export default function Home() {
     <main className="min-h-screen bg-background">
       <WalletHeader />
       
-      <div className="px-4 space-y-8 mt-20 pb-12">
+      <div className="px-4 space-y-8 mt-16 pb-12">
         <WinnerCarousel />
         
         <LiveActivityFeed />
