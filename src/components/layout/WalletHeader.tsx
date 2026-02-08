@@ -21,9 +21,9 @@ export function WalletHeader() {
             </div>
           </div>
           <div className="flex gap-2">
-            <Button variant="ghost" size="icon" className="text-primary-foreground hover:bg-white/10 rounded-2xl h-9 w-9 border border-white/10 relative">
+            <Button variant="ghost" size="icon" className="bg-white text-primary hover:bg-white/90 rounded-2xl h-9 w-9 shadow-sm relative">
               <Bell className="h-4 w-4" />
-              <span className="absolute top-1 right-1 h-2 w-2 bg-red-500 rounded-full border-2 border-primary animate-pulse" />
+              <span className="absolute top-1 right-1 h-2 w-2 bg-red-500 rounded-full border-2 border-white animate-pulse" />
             </Button>
           </div>
         </div>
