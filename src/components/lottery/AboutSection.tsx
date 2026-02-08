@@ -1,4 +1,4 @@
-import { ShieldCheck, Info } from 'lucide-react';
+import { ShieldCheck, Info, ShieldAlert } from 'lucide-react';
 
 export function AboutSection() {
   return (
@@ -10,7 +10,15 @@ export function AboutSection() {
       <p className="text-sm text-muted-foreground leading-relaxed">
         NOK (No One Knows) is a premier transparent game platform. We utilize cryptographically secure random selection to ensure every draw is 100% fair and unbiased.
       </p>
-      <div className="grid grid-cols-2 gap-4">
+      
+      <div className="bg-destructive/5 border border-destructive/10 rounded-xl p-3 flex items-start gap-2">
+        <ShieldAlert className="h-4 w-4 text-destructive shrink-0 mt-0.5" />
+        <p className="text-[10px] font-bold text-destructive">
+          NOK will never contact you for additional payments to release a prize.
+        </p>
+      </div>
+
+      <div className="grid grid-cols-2 gap-4 pt-2">
         <div className="flex items-start gap-2">
           <ShieldCheck className="h-4 w-4 text-primary mt-0.5" />
           <div className="space-y-0.5">
