@@ -66,7 +66,7 @@ export default function ProfilePage() {
           Logout Account
         </Button>
         <p className="text-center text-[10px] text-muted-foreground uppercase tracking-widest font-bold">
-          NOK Lottery App v1.0.4 (Secure)
+          NOK Game App v1.0.4 (Secure)
         </p>
       </div>
 

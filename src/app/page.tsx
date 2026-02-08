@@ -1,7 +1,7 @@
 import {WalletHeader} from '@/components/layout/WalletHeader';
 import {WinnerCarousel} from '@/components/lottery/WinnerCarousel';
 import {CategoryGrid} from '@/components/lottery/CategoryGrid';
-import {LotteryList} from '@/components/lottery/LotteryList';
+import {GameList} from '@/components/lottery/GameList';
 import {BottomNav} from '@/components/layout/BottomNav';
 import {AboutSection} from '@/components/lottery/AboutSection';
 
@@ -20,10 +20,10 @@ export default function Home() {
 
         <div className="space-y-4">
           <div className="flex items-center justify-between px-1">
-            <h2 className="text-lg font-semibold">Active Draws</h2>
+            <h2 className="text-lg font-semibold">Active Games</h2>
             <button className="text-primary text-sm font-medium">View All</button>
           </div>
-          <LotteryList />
+          <GameList />
         </div>
 
         <AboutSection />

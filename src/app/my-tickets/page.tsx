@@ -50,7 +50,7 @@ export default function MyTicketsPage() {
             <Calendar className="h-12 w-12 text-muted-foreground" />
             <div>
               <p className="font-bold">No past entries</p>
-              <p className="text-sm text-muted-foreground">Your draw history will appear here.</p>
+              <p className="text-sm text-muted-foreground">Your game history will appear here.</p>
             </div>
           </div>
         </TabsContent>

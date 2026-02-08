@@ -5,10 +5,10 @@ export function AboutSection() {
     <div className="bg-white rounded-2xl p-6 border border-border/50 shadow-sm space-y-4">
       <div className="flex items-center gap-2">
         <Info className="h-5 w-5 text-primary" />
-        <h2 className="text-lg font-bold">About NOK Lottery</h2>
+        <h2 className="text-lg font-bold">About NOK Game</h2>
       </div>
       <p className="text-sm text-muted-foreground leading-relaxed">
-        NOK (No One Knows) is a premier transparent lottery platform. We utilize cryptographically secure random selection to ensure every draw is 100% fair and unbiased.
+        NOK (No One Knows) is a premier transparent game platform. We utilize cryptographically secure random selection to ensure every draw is 100% fair and unbiased.
       </p>
       <div className="grid grid-cols-2 gap-4">
         <div className="flex items-start gap-2">

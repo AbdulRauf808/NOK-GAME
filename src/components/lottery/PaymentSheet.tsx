@@ -15,11 +15,11 @@ import { useToast } from "@/hooks/use-toast"
 interface PaymentSheetProps {
   isOpen: boolean;
   onClose: () => void;
-  lotteryTitle: string;
+  gameTitle: string;
   price: number;
 }
 
-export function PaymentSheet({ isOpen, onClose, lotteryTitle, price }: PaymentSheetProps) {
+export function PaymentSheet({ isOpen, onClose, gameTitle, price }: PaymentSheetProps) {
   const [step, setStep] = useState<'confirm' | 'otp' | 'success'>('confirm');
   const [otp, setOtp] = useState("");
   const [transactionDetails, setTransactionDetails] = useState<{
@@ -85,7 +85,7 @@ export function PaymentSheet({ isOpen, onClose, lotteryTitle, price }: PaymentSh
             <div className="space-y-4">
               <div className="flex justify-between items-center px-1">
                 <span className="text-muted-foreground">Item:</span>
-                <span className="font-semibold">{lotteryTitle} Entry</span>
+                <span className="font-semibold">{gameTitle} Entry</span>
               </div>
               <div className="flex justify-between items-center px-1">
                 <span className="text-muted-foreground">Amount:</span>
@@ -147,10 +147,9 @@ export function PaymentSheet({ isOpen, onClose, lotteryTitle, price }: PaymentSh
                 <Check className="h-10 w-10 text-white stroke-[3px]" />
               </div>
               <h3 className="text-2xl font-bold text-center">Payment Successful</h3>
-              <p className="text-muted-foreground text-sm text-center">Your entry for {lotteryTitle} is confirmed!</p>
+              <p className="text-muted-foreground text-sm text-center">Your entry for {gameTitle} is confirmed!</p>
             </div>
             
-            {/* Receipt Card */}
             <div className="w-full bg-white rounded-3xl border-2 border-dashed border-border p-6 space-y-4 shadow-sm relative overflow-hidden">
                <div className="absolute top-0 right-0 -mr-4 -mt-4 h-12 w-12 bg-primary/5 rounded-full" />
                
@@ -200,7 +199,6 @@ export function PaymentSheet({ isOpen, onClose, lotteryTitle, price }: PaymentSh
 
                <div className="pt-4 border-t border-dashed border-border flex flex-col items-center">
                  <div className="bg-slate-100 h-10 w-full rounded-md flex items-center justify-center opacity-40">
-                   {/* Mock Barcode */}
                    <div className="w-4/5 flex justify-around items-end h-6 gap-0.5">
                      {[...Array(30)].map((_, i) => (
                        <div key={i} className="bg-black flex-1" style={{ height: `${Math.random() * 100}%` }} />

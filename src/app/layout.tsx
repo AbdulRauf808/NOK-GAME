@@ -3,8 +3,8 @@ import './globals.css';
 import {Toaster} from '@/components/ui/toaster';
 
 export const metadata: Metadata = {
-  title: 'NOK - Lottery Wallet',
-  description: 'Secure. Financial. Trustworthy. The modern USA lottery experience.',
+  title: 'NOK - Game Wallet',
+  description: 'Secure. Financial. Trustworthy. The modern game experience.',
 };
 
 export default function RootLayout({
