@@ -7,13 +7,16 @@ import {AboutSection} from '@/components/lottery/AboutSection';
 import {LiveActivityFeed} from '@/components/lottery/LiveActivityFeed';
 import {DrawArchive} from '@/components/lottery/DrawArchive';
 import {FounderVision} from '@/components/lottery/FounderVision';
+import {StatsCounter} from '@/components/lottery/StatsCounter';
 
 export default function Home() {
   return (
     <main className="min-h-screen bg-background">
       <WalletHeader />
       
-      <div className="px-4 space-y-8 mt-12 pb-12">
+      <div className="px-4 space-y-8 mt-16 pb-12">
+        <StatsCounter />
+        
         <WinnerCarousel />
         
         <LiveActivityFeed />
