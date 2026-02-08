@@ -10,18 +10,18 @@ export default function Home() {
     <main className="min-h-screen bg-background">
       <WalletHeader />
       
-      <div className="px-4 space-y-6 mt-4">
+      <div className="px-4 space-y-8 mt-20">
         <WinnerCarousel />
         
-        <div className="space-y-2">
-          <h2 className="text-lg font-semibold px-1">Quick Categories</h2>
+        <div className="space-y-3">
+          <h2 className="text-lg font-bold px-1 text-foreground">Quick Categories</h2>
           <CategoryGrid />
         </div>
 
         <div className="space-y-4">
           <div className="flex items-center justify-between px-1">
-            <h2 className="text-lg font-semibold">Active Games</h2>
-            <button className="text-primary text-sm font-medium">View All</button>
+            <h2 className="text-lg font-bold text-foreground">Active Games</h2>
+            <button className="text-primary text-sm font-bold">View All</button>
           </div>
           <GameList />
         </div>
