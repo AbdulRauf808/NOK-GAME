@@ -1,10 +1,12 @@
 import { BottomNav } from "@/components/layout/BottomNav";
-import { User, ShieldCheck, History, ChevronRight, Settings, LogOut, Info, Lock } from "lucide-react";
+import { User, ShieldCheck, History, ChevronRight, Settings, LogOut, Info, Lock, Star } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
+import Link from "next/link";
 
 export default function ProfilePage() {
   const profileItems = [
+    { icon: Star, label: "Trust & Transparency", extra: "4.9/5 Rating", href: "/trust", highlight: true },
     { icon: User, label: "Personal Information", extra: "Verified" },
     { icon: ShieldCheck, label: "KYC Verification", extra: "Completed", isSuccess: true },
     { icon: History, label: "Transaction History" },
@@ -37,27 +39,40 @@ export default function ProfilePage() {
       </div>
 
       <div className="space-y-2">
-        {profileItems.map((item, idx) => (
-          <button
-            key={idx}
-            className="w-full flex items-center justify-between p-4 bg-white rounded-2xl border border-border/50 transition-all hover:bg-slate-50 active:scale-[0.98]"
-          >
-            <div className="flex items-center gap-3">
-              <div className="h-10 w-10 bg-slate-50 rounded-xl flex items-center justify-center">
-                <item.icon className="h-5 w-5 text-muted-foreground" />
+        {profileItems.map((item, idx) => {
+          const content = (
+            <div className="w-full flex items-center justify-between p-4 bg-white rounded-2xl border border-border/50 transition-all hover:bg-slate-50 active:scale-[0.98]">
+              <div className="flex items-center gap-3">
+                <div className={`h-10 w-10 ${item.highlight ? 'bg-primary/5' : 'bg-slate-50'} rounded-xl flex items-center justify-center`}>
+                  <item.icon className={`h-5 w-5 ${item.highlight ? 'text-primary' : 'text-muted-foreground'}`} />
+                </div>
+                <span className={`font-semibold text-sm ${item.highlight ? 'text-primary' : ''}`}>{item.label}</span>
               </div>
-              <span className="font-semibold text-sm">{item.label}</span>
+              <div className="flex items-center gap-2">
+                {item.extra && (
+                  <span className={`text-[10px] font-bold uppercase tracking-wider ${item.isSuccess || item.highlight ? 'text-primary' : 'text-muted-foreground'}`}>
+                    {item.extra}
+                  </span>
+                )}
+                <ChevronRight className="h-4 w-4 text-muted-foreground/50" />
+              </div>
             </div>
-            <div className="flex items-center gap-2">
-              {item.extra && (
-                <span className={`text-[10px] font-bold uppercase tracking-wider ${item.isSuccess ? 'text-primary' : 'text-muted-foreground'}`}>
-                  {item.extra}
-                </span>
-              )}
-              <ChevronRight className="h-4 w-4 text-muted-foreground/50" />
-            </div>
-          </button>
-        ))}
+          );
+
+          if (item.href) {
+            return (
+              <Link key={idx} href={item.href} className="block w-full">
+                {content}
+              </Link>
+            );
+          }
+
+          return (
+            <button key={idx} className="w-full block">
+              {content}
+            </button>
+          );
+        })}
       </div>
 
       <div className="mt-8 space-y-4">
