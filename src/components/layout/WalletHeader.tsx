@@ -27,46 +27,43 @@ export function WalletHeader() {
           </div>
         </div>
 
-        {/* Enhanced Trust Strip */}
-        <div className="w-full px-2 pt-8 border-t border-white/20">
-          <div className="grid grid-cols-2 gap-4">
-            <div className="flex items-center gap-3 text-white group">
-              <div className="h-9 w-9 rounded-xl bg-white/15 flex items-center justify-center border border-white/10 shadow-sm backdrop-blur-sm">
-                <Lock className="h-4 w-4" />
+        {/* Enhanced Trust Strip - Single Row with Animations */}
+        <div className="w-full px-1 pt-8 border-t border-white/20">
+          <div className="flex items-center justify-between gap-1 overflow-x-auto no-scrollbar py-2">
+            <div className="flex flex-col items-center gap-2 text-white min-w-[70px] group">
+              <div className="h-10 w-10 rounded-xl bg-white/15 flex items-center justify-center border border-white/10 shadow-sm backdrop-blur-sm transition-transform group-hover:scale-110">
+                <Lock className="h-4 w-4 animate-pulse" />
               </div>
-              <div className="flex flex-col">
-                <span className="text-[10px] font-black uppercase tracking-[0.1em]">Secure</span>
-                <span className="text-[8px] text-white/70 uppercase font-bold tracking-tighter">Payments</span>
+              <div className="flex flex-col items-center">
+                <span className="text-[8px] font-black uppercase tracking-[0.1em]">Secure</span>
               </div>
             </div>
             
-            <div className="flex items-center gap-3 text-white group">
-              <div className="h-9 w-9 rounded-xl bg-white/15 flex items-center justify-center border border-white/10 shadow-sm backdrop-blur-sm">
-                <Video className="h-4 w-4" />
+            <div className="flex flex-col items-center gap-2 text-white min-w-[70px] group">
+              <div className="h-10 w-10 rounded-xl bg-white/15 flex items-center justify-center border border-white/10 shadow-sm backdrop-blur-sm transition-transform group-hover:scale-110">
+                <Video className="h-4 w-4 text-red-400 fill-red-400/20" />
+                <div className="absolute top-1 right-1 h-1.5 w-1.5 bg-red-500 rounded-full animate-ping" />
               </div>
-              <div className="flex flex-col">
-                <span className="text-[10px] font-black uppercase tracking-[0.1em]">Live</span>
-                <span className="text-[8px] text-white/70 uppercase font-bold tracking-tighter">Verified Draws</span>
-              </div>
-            </div>
-
-            <div className="flex items-center gap-3 text-white group">
-              <div className="h-9 w-9 rounded-xl bg-white/15 flex items-center justify-center border border-white/10 shadow-sm backdrop-blur-sm">
-                <Shield className="h-4 w-4" />
-              </div>
-              <div className="flex flex-col">
-                <span className="text-[10px] font-black uppercase tracking-[0.1em]">KYC</span>
-                <span className="text-[8px] text-white/70 uppercase font-bold tracking-tighter">Protected</span>
+              <div className="flex flex-col items-center">
+                <span className="text-[8px] font-black uppercase tracking-[0.1em]">Live</span>
               </div>
             </div>
 
-            <div className="flex items-center gap-3 text-white group">
-              <div className="h-9 w-9 rounded-xl bg-white/15 flex items-center justify-center border border-white/10 shadow-sm backdrop-blur-sm">
+            <div className="flex flex-col items-center gap-2 text-white min-w-[70px] group">
+              <div className="h-10 w-10 rounded-xl bg-white/15 flex items-center justify-center border border-white/10 shadow-sm backdrop-blur-sm transition-transform group-hover:scale-110">
+                <Shield className="h-4 w-4 animate-bounce duration-[2000ms]" />
+              </div>
+              <div className="flex flex-col items-center">
+                <span className="text-[8px] font-black uppercase tracking-[0.1em]">KYC</span>
+              </div>
+            </div>
+
+            <div className="flex flex-col items-center gap-2 text-white min-w-[70px] group">
+              <div className="h-10 w-10 rounded-xl bg-white/15 flex items-center justify-center border border-white/10 shadow-sm backdrop-blur-sm transition-transform group-hover:scale-110">
                 <FileText className="h-4 w-4" />
               </div>
-              <div className="flex flex-col">
-                <span className="text-[10px] font-black uppercase tracking-[0.1em]">Registered</span>
-                <span className="text-[8px] text-white/70 uppercase font-bold tracking-tighter">Platform</span>
+              <div className="flex flex-col items-center">
+                <span className="text-[8px] font-black uppercase tracking-[0.1em]">Licensed</span>
               </div>
             </div>
           </div>
