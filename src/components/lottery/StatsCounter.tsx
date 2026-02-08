@@ -10,8 +10,8 @@ export function StatsCounter() {
   useEffect(() => {
     let startTimestamp: number | null = null;
     const duration = 2000; // 2 seconds animation
-    const targetAmount = 1248500;
-    const targetWinners = 1284;
+    const targetAmount = 1948500;
+    const targetWinners = 1477;
 
     const step = (timestamp: number) => {
       if (!startTimestamp) startTimestamp = timestamp;
