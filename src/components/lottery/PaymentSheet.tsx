@@ -9,7 +9,7 @@ import {
 } from "@/components/ui/sheet"
 import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
-import { CheckCircle2, Wallet, ShieldCheck, Download, Calendar, Clock, Hash, FileText } from "lucide-react"
+import { Check, Wallet, ShieldCheck, Download, Calendar, Clock, Hash, FileText } from "lucide-react"
 import { useToast } from "@/hooks/use-toast"
 
 interface PaymentSheetProps {
@@ -143,8 +143,8 @@ export function PaymentSheet({ isOpen, onClose, lotteryTitle, price }: PaymentSh
         {step === 'success' && transactionDetails && (
           <div className="flex flex-col items-center py-4 space-y-6">
             <div className="flex flex-col items-center space-y-2">
-              <div className="h-20 w-20 bg-primary/10 rounded-full flex items-center justify-center animate-in zoom-in-50 duration-500 mb-2">
-                <CheckCircle2 className="h-12 w-12 text-primary" />
+              <div className="h-20 w-20 bg-primary rounded-full flex items-center justify-center animate-in zoom-in-50 duration-500 mb-2 shadow-lg shadow-primary/20">
+                <Check className="h-10 w-10 text-white stroke-[3px]" />
               </div>
               <h3 className="text-2xl font-bold text-center">Payment Successful</h3>
               <p className="text-muted-foreground text-sm text-center">Your entry for {lotteryTitle} is confirmed!</p>
