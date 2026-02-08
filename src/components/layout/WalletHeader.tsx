@@ -5,12 +5,17 @@ export function WalletHeader() {
   return (
     <div className="bg-primary pt-12 pb-24 px-4 rounded-b-[2rem] shadow-lg relative">
       <div className="flex justify-between items-center mb-6">
-        <div>
-          <p className="text-primary-foreground/80 text-sm">Hi, Ahmad Khan</p>
-          <h1 className="text-primary-foreground text-xl font-bold">Welcome Back</h1>
+        <div className="flex items-center gap-3">
+          <div className="h-12 w-12 bg-white rounded-2xl flex items-center justify-center shadow-inner">
+            <span className="text-primary font-black text-lg tracking-tighter">NOK</span>
+          </div>
+          <div>
+            <p className="text-primary-foreground/80 text-sm">Hi, Ahmad Khan</p>
+            <h1 className="text-primary-foreground text-xl font-bold leading-tight">Welcome Back</h1>
+          </div>
         </div>
         <div className="flex gap-2">
-          <Button variant="ghost" size="icon" className="text-primary-foreground hover:bg-white/10">
+          <Button variant="ghost" size="icon" className="text-primary-foreground hover:bg-white/10 rounded-full">
             <Bell className="h-5 w-5" />
           </Button>
         </div>
