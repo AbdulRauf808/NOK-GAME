@@ -33,7 +33,7 @@ export function Footer() {
           </Link>
         </div>
         
-        <div className="flex flex-col items-center gap-2">
+        <div className="flex flex-col items-center gap-3">
           <div className="flex items-center gap-4 text-[9px] text-muted-foreground uppercase tracking-[0.2em] font-normal">
             <Link href="#" className="hover:text-primary transition-colors">Terms</Link>
             <span>•</span>
@@ -41,9 +41,14 @@ export function Footer() {
             <span>•</span>
             <Link href="#" className="hover:text-primary transition-colors">Support</Link>
           </div>
-          <p className="text-[9px] text-muted-foreground/50 uppercase tracking-[0.2em] font-normal">
-            © 2025 NOK Game Platform
-          </p>
+          <div className="text-center space-y-1">
+            <p className="text-[10px] text-muted-foreground/70 uppercase tracking-[0.1em] font-medium">
+              © 2026 NOK – No One Knows
+            </p>
+            <p className="text-[9px] text-muted-foreground/40 uppercase tracking-[0.1em] font-normal">
+              All Rights Reserved.
+            </p>
+          </div>
         </div>
       </div>
     </footer>
