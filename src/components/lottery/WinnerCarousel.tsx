@@ -12,9 +12,9 @@ import Image from "next/image"
 import {PlaceHolderImages} from "@/lib/placeholder-images"
 
 const winners = [
-  { id: 1, name: "Ahsan M***", prize: "Luxury Sedan", image: PlaceHolderImages[0]?.imageUrl },
-  { id: 2, name: "Maria K***", prize: "iPhone 15 Pro", image: PlaceHolderImages[1]?.imageUrl },
-  { id: 3, name: "Bilal S***", prize: "50k Cash", image: PlaceHolderImages[2]?.imageUrl },
+  { id: 1, name: "Michael B***", prize: "Luxury Sedan", image: PlaceHolderImages[0]?.imageUrl },
+  { id: 2, name: "Sarah J***", prize: "iPhone 15 Pro", image: PlaceHolderImages[1]?.imageUrl },
+  { id: 3, name: "David R***", prize: "50k Cash", image: PlaceHolderImages[2]?.imageUrl },
 ];
 
 export function WinnerCarousel() {
