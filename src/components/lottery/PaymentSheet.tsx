@@ -9,7 +9,7 @@ import {
 } from "@/components/ui/sheet"
 import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
-import { CheckCircle2, Wallet, ShieldCheck, X } from "lucide-react"
+import { CheckCircle2, Wallet, ShieldCheck, Download, Calendar, Clock, Hash, FileText } from "lucide-react"
 import { useToast } from "@/hooks/use-toast"
 
 interface PaymentSheetProps {
@@ -22,10 +22,15 @@ interface PaymentSheetProps {
 export function PaymentSheet({ isOpen, onClose, lotteryTitle, price }: PaymentSheetProps) {
   const [step, setStep] = useState<'confirm' | 'otp' | 'success'>('confirm');
   const [otp, setOtp] = useState("");
+  const [transactionDetails, setTransactionDetails] = useState<{
+    id: string;
+    date: string;
+    time: string;
+  } | null>(null);
+  
   const { toast } = useToast();
 
   const handleConfirm = () => {
-    // If high value, trigger OTP. Let's say high value is > $100
     if (price >= 100) {
       setStep('otp');
     } else {
@@ -36,6 +41,12 @@ export function PaymentSheet({ isOpen, onClose, lotteryTitle, price }: PaymentSh
   const processPayment = () => {
     // Simulate payment processing
     setTimeout(() => {
+      const now = new Date();
+      setTransactionDetails({
+        id: `NOK-${Math.floor(Math.random() * 900000 + 100000)}`,
+        date: now.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' }),
+        time: now.toLocaleTimeString('en-US', { hour: '2-digit', minute: '2-digit' }),
+      });
       setStep('success');
     }, 1500);
   };
@@ -43,12 +54,13 @@ export function PaymentSheet({ isOpen, onClose, lotteryTitle, price }: PaymentSh
   const reset = () => {
     setStep('confirm');
     setOtp("");
+    setTransactionDetails(null);
     onClose();
   };
 
   return (
     <Sheet open={isOpen} onOpenChange={(open) => !open && reset()}>
-      <SheetContent side="bottom" className="rounded-t-[2rem] px-6 pb-12 outline-none h-auto max-h-[90vh] overflow-y-auto">
+      <SheetContent side="bottom" className="rounded-t-[2rem] px-6 pb-12 outline-none h-auto max-h-[95vh] overflow-y-auto">
         <div className="w-12 h-1 bg-border rounded-full mx-auto mb-6" />
         
         {step === 'confirm' && (
@@ -128,33 +140,92 @@ export function PaymentSheet({ isOpen, onClose, lotteryTitle, price }: PaymentSh
           </div>
         )}
 
-        {step === 'success' && (
-          <div className="flex flex-col items-center justify-center py-10 space-y-6">
-            <div className="h-24 w-24 bg-green-50 rounded-full flex items-center justify-center animate-in zoom-in-50 duration-500">
-              <CheckCircle2 className="h-16 w-16 text-primary" />
-            </div>
-            <div className="text-center space-y-2">
-              <h3 className="text-2xl font-bold">Payment Successful</h3>
-              <p className="text-muted-foreground">Your entry for {lotteryTitle} is confirmed!</p>
+        {step === 'success' && transactionDetails && (
+          <div className="flex flex-col items-center py-4 space-y-6">
+            <div className="flex flex-col items-center space-y-2">
+              <div className="h-20 w-20 bg-primary/10 rounded-full flex items-center justify-center animate-in zoom-in-50 duration-500 mb-2">
+                <CheckCircle2 className="h-12 w-12 text-primary" />
+              </div>
+              <h3 className="text-2xl font-bold text-center">Payment Successful</h3>
+              <p className="text-muted-foreground text-sm text-center">Your entry for {lotteryTitle} is confirmed!</p>
             </div>
             
-            <div className="w-full bg-secondary/50 rounded-2xl p-4 border border-dashed border-primary/20">
-              <div className="flex justify-between text-sm mb-2">
-                <span className="text-muted-foreground">Transaction ID:</span>
-                <span className="font-mono font-medium">#NOK-829104</span>
-              </div>
-              <div className="flex justify-between text-sm">
-                <span className="text-muted-foreground">Entry Number:</span>
-                <span className="font-bold text-primary">#ENTRY-X902</span>
-              </div>
+            {/* Receipt Card */}
+            <div className="w-full bg-white rounded-3xl border-2 border-dashed border-border p-6 space-y-4 shadow-sm relative overflow-hidden">
+               <div className="absolute top-0 right-0 -mr-4 -mt-4 h-12 w-12 bg-primary/5 rounded-full" />
+               
+               <div className="flex items-center gap-2 text-primary font-bold text-sm border-b pb-3 border-border/50">
+                 <FileText className="h-4 w-4" />
+                 <span>Digital Receipt</span>
+               </div>
+
+               <div className="space-y-3">
+                 <div className="flex justify-between items-center">
+                   <div className="flex items-center gap-2 text-muted-foreground text-xs uppercase font-bold tracking-wider">
+                     <Hash className="h-3 w-3" />
+                     <span>Transaction ID</span>
+                   </div>
+                   <span className="font-mono text-sm font-bold">{transactionDetails.id}</span>
+                 </div>
+
+                 <div className="flex justify-between items-center">
+                   <div className="flex items-center gap-2 text-muted-foreground text-xs uppercase font-bold tracking-wider">
+                     <Calendar className="h-3 w-3" />
+                     <span>Date</span>
+                   </div>
+                   <span className="text-sm font-semibold">{transactionDetails.date}</span>
+                 </div>
+
+                 <div className="flex justify-between items-center">
+                   <div className="flex items-center gap-2 text-muted-foreground text-xs uppercase font-bold tracking-wider">
+                     <Clock className="h-3 w-3" />
+                     <span>Time</span>
+                   </div>
+                   <span className="text-sm font-semibold">{transactionDetails.time}</span>
+                 </div>
+
+                 <div className="flex justify-between items-center pt-2 border-t border-border/50">
+                   <span className="text-muted-foreground text-xs uppercase font-bold tracking-wider">Payment Method</span>
+                   <span className="text-sm font-semibold flex items-center gap-1">
+                     <Wallet className="h-3 w-3 text-primary" />
+                     NOK Wallet
+                   </span>
+                 </div>
+
+                 <div className="flex justify-between items-center pt-2">
+                   <span className="text-foreground font-bold">Amount Paid</span>
+                   <span className="text-xl font-black text-primary">${price.toFixed(2)}</span>
+                 </div>
+               </div>
+
+               <div className="pt-4 border-t border-dashed border-border flex flex-col items-center">
+                 <div className="bg-slate-100 h-10 w-full rounded-md flex items-center justify-center opacity-40">
+                   {/* Mock Barcode */}
+                   <div className="w-4/5 flex justify-around items-end h-6 gap-0.5">
+                     {[...Array(30)].map((_, i) => (
+                       <div key={i} className="bg-black flex-1" style={{ height: `${Math.random() * 100}%` }} />
+                     ))}
+                   </div>
+                 </div>
+                 <p className="text-[10px] text-muted-foreground mt-2 uppercase font-bold tracking-[0.2em]">Verified Transaction</p>
+               </div>
             </div>
 
-            <Button 
-              onClick={reset}
-              className="w-full h-12 rounded-xl bg-primary hover:bg-primary/90 font-bold"
-            >
-              Back to Home
-            </Button>
+            <div className="w-full space-y-3">
+              <Button 
+                variant="outline"
+                className="w-full h-12 rounded-xl flex gap-2 font-bold border-primary/20 text-primary"
+              >
+                <Download className="h-4 w-4" />
+                Download Receipt
+              </Button>
+              <Button 
+                onClick={reset}
+                className="w-full h-12 rounded-xl bg-primary hover:bg-primary/90 font-bold"
+              >
+                Back to Home
+              </Button>
+            </div>
           </div>
         )}
       </SheetContent>
