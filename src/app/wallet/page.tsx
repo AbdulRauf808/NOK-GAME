@@ -15,22 +15,24 @@ export default function WalletPage() {
     <main className="min-h-screen bg-background p-4 pb-24">
       <h1 className="text-2xl font-bold pt-4 mb-6 px-1">My Wallet</h1>
 
-      <div className="bg-primary p-6 rounded-[2.5rem] shadow-xl text-primary-foreground mb-8 relative overflow-hidden">
-        <div className="absolute top-0 right-0 p-4 opacity-10">
+      <div className="bg-gradient-to-br from-primary via-primary to-primary/80 animate-gradient-x p-6 rounded-[2.5rem] shadow-2xl text-primary-foreground mb-8 relative overflow-hidden group">
+        <div className="absolute top-0 right-0 p-4 opacity-10 group-hover:scale-110 transition-transform duration-700">
           <History className="h-32 w-32" />
         </div>
-        <p className="text-primary-foreground/70 text-sm font-medium uppercase tracking-widest mb-1">Available Balance</p>
-        <h2 className="text-4xl font-black mb-6">$124.50</h2>
-        
-        <div className="grid grid-cols-2 gap-3">
-          <Button className="bg-white text-primary hover:bg-white/90 rounded-2xl h-12 font-bold flex gap-2">
-            <Plus className="h-5 w-5" />
-            Add Cash
-          </Button>
-          <Button className="bg-primary-foreground/20 hover:bg-primary-foreground/30 text-white rounded-2xl h-12 font-bold flex gap-2 border-0">
-            <ArrowDownToLine className="h-5 w-5" />
-            Withdraw
-          </Button>
+        <div className="relative z-10">
+          <p className="text-primary-foreground/70 text-sm font-medium uppercase tracking-widest mb-1">Available Balance</p>
+          <h2 className="text-4xl font-black mb-6 animate-in slide-in-from-left duration-500">$124.50</h2>
+          
+          <div className="grid grid-cols-2 gap-3">
+            <Button className="bg-white text-primary hover:bg-white/90 rounded-2xl h-12 font-bold flex gap-2 shadow-xl active:scale-95 transition-all">
+              <Plus className="h-5 w-5" />
+              Add Cash
+            </Button>
+            <Button className="bg-white/20 backdrop-blur-md hover:bg-white/30 text-white rounded-2xl h-12 font-bold flex gap-2 border border-white/10 active:scale-95 transition-all">
+              <ArrowDownToLine className="h-5 w-5" />
+              Withdraw
+            </Button>
+          </div>
         </div>
       </div>
 
@@ -43,7 +45,7 @@ export default function WalletPage() {
 
       <div className="space-y-3">
         {transactions.map((tx) => (
-          <div key={tx.id} className="bg-white p-4 rounded-2xl border border-border/50 shadow-sm flex items-center justify-between">
+          <div key={tx.id} className="bg-white p-4 rounded-2xl border border-border/50 shadow-sm flex items-center justify-between transition-all hover:bg-slate-50">
             <div className="flex items-center gap-3">
               <div className={`h-10 w-10 rounded-xl flex items-center justify-center ${tx.type === 'Credit' ? 'bg-green-50 text-primary' : 'bg-red-50 text-red-500'}`}>
                 {tx.type === 'Credit' ? <Plus className="h-5 w-5" /> : <ArrowDownToLine className="h-5 w-5" />}

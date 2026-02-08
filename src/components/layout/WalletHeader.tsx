@@ -3,7 +3,7 @@ import {Button} from '@/components/ui/button';
 
 export function WalletHeader() {
   return (
-    <div className="bg-primary pt-6 pb-28 px-4 rounded-b-[3rem] shadow-lg relative">
+    <div className="bg-gradient-to-br from-primary via-primary to-primary/80 animate-gradient-x pt-6 pb-28 px-4 rounded-b-[3rem] shadow-lg relative">
       {/* Top Brand Bar */}
       <div className="flex flex-col items-center">
         <div className="h-10 w-10 bg-white rounded-xl flex items-center justify-center shadow-2xl mb-4 animate-in zoom-in-50 duration-500 rotate-3 hover:rotate-0 transition-transform">
@@ -21,8 +21,9 @@ export function WalletHeader() {
             </div>
           </div>
           <div className="flex gap-2">
-            <Button variant="ghost" size="icon" className="text-primary-foreground hover:bg-white/10 rounded-2xl h-9 w-9 border border-white/10">
+            <Button variant="ghost" size="icon" className="text-primary-foreground hover:bg-white/10 rounded-2xl h-9 w-9 border border-white/10 relative">
               <Bell className="h-4 w-4" />
+              <span className="absolute top-1 right-1 h-2 w-2 bg-red-500 rounded-full border-2 border-primary animate-pulse" />
             </Button>
           </div>
         </div>
@@ -30,12 +31,12 @@ export function WalletHeader() {
         {/* Enhanced Trust Strip - Single Row with Pill Designs */}
         <div className="w-full px-1 pt-4 border-t border-white/10">
           <div className="flex items-center gap-2 overflow-x-auto no-scrollbar py-1">
-            <div className="flex items-center gap-2 bg-white/10 backdrop-blur-md rounded-2xl px-3 py-2 border border-white/10 shadow-sm transition-all hover:scale-105 active:scale-95 shrink-0">
+            <div className="flex items-center gap-2 bg-white/15 backdrop-blur-lg rounded-2xl px-3 py-2 border border-white/10 shadow-sm transition-all hover:scale-105 active:scale-95 shrink-0">
               <Lock className="h-3 w-3 text-white animate-pulse" />
               <span className="text-[9px] font-black text-white uppercase tracking-widest">Secure</span>
             </div>
             
-            <div className="flex items-center gap-2 bg-white/10 backdrop-blur-md rounded-2xl px-3 py-2 border border-white/10 shadow-sm transition-all hover:scale-105 active:scale-95 shrink-0 relative">
+            <div className="flex items-center gap-2 bg-white/15 backdrop-blur-lg rounded-2xl px-3 py-2 border border-white/10 shadow-sm transition-all hover:scale-105 active:scale-95 shrink-0 relative">
               <div className="relative">
                 <Video className="h-3 w-3 text-red-400 fill-red-400/20" />
                 <div className="absolute -top-1 -right-1 h-1.5 w-1.5 bg-red-500 rounded-full animate-ping" />
@@ -43,12 +44,12 @@ export function WalletHeader() {
               <span className="text-[9px] font-black text-white uppercase tracking-widest">Live</span>
             </div>
 
-            <div className="flex items-center gap-2 bg-white/10 backdrop-blur-md rounded-2xl px-3 py-2 border border-white/10 shadow-sm transition-all hover:scale-105 active:scale-95 shrink-0">
+            <div className="flex items-center gap-2 bg-white/15 backdrop-blur-lg rounded-2xl px-3 py-2 border border-white/10 shadow-sm transition-all hover:scale-105 active:scale-95 shrink-0">
               <Shield className="h-3 w-3 text-white animate-bounce duration-[2000ms]" />
               <span className="text-[9px] font-black text-white uppercase tracking-widest">KYC</span>
             </div>
 
-            <div className="flex items-center gap-2 bg-white/10 backdrop-blur-md rounded-2xl px-3 py-2 border border-white/10 shadow-sm transition-all hover:scale-105 active:scale-95 shrink-0">
+            <div className="flex items-center gap-2 bg-white/15 backdrop-blur-lg rounded-2xl px-3 py-2 border border-white/10 shadow-sm transition-all hover:scale-105 active:scale-95 shrink-0">
               <FileText className="h-3 w-3 text-white animate-pulse" />
               <span className="text-[9px] font-black text-white uppercase tracking-widest">Legal</span>
             </div>
@@ -56,8 +57,8 @@ export function WalletHeader() {
         </div>
       </div>
 
-      {/* Floating Balance Card */}
-      <div className="absolute -bottom-10 left-4 right-4 bg-white rounded-3xl shadow-xl p-5 flex flex-col gap-4 border border-border/50 z-10">
+      {/* Floating Balance Card with Glassmorphism */}
+      <div className="absolute -bottom-10 left-4 right-4 bg-white/90 backdrop-blur-xl rounded-3xl shadow-2xl p-5 flex flex-col gap-4 border border-white/20 z-10 animate-float">
         <div className="flex justify-between items-center">
           <div>
             <p className="text-muted-foreground text-[9px] font-bold uppercase tracking-[0.15em] mb-0.5">Available Balance</p>
@@ -73,7 +74,7 @@ export function WalletHeader() {
             <Plus className="h-3 w-3" />
             Add
           </Button>
-          <Button variant="outline" className="w-full flex gap-2 rounded-2xl h-10 border-primary/20 text-primary font-bold text-xs transition-all active:scale-95">
+          <Button variant="outline" className="w-full flex gap-2 rounded-2xl h-10 border-primary/20 text-primary font-bold text-xs transition-all active:scale-95 bg-white/50 backdrop-blur-sm">
             <ArrowDownToLine className="h-3 w-3" />
             Withdraw
           </Button>
