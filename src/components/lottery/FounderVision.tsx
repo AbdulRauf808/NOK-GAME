@@ -13,9 +13,11 @@ export function FounderVision() {
         </div>
         
         <div className="space-y-4">
-          <h2 className="text-2xl font-black text-foreground leading-tight">Our mission is to make aspirational products accessible to everyone — in a way that is fair, transparent, and secure.</h2>
+          <h2 className="text-xl font-medium text-foreground leading-tight">
+            Our mission is to make aspirational products accessible to everyone — in a way that is fair, transparent, and secure.
+          </h2>
           
-          <div className="space-y-4 text-sm text-muted-foreground leading-relaxed font-medium">
+          <div className="text-sm text-muted-foreground leading-relaxed font-normal">
             <p>
               We exist for people who have dreamed of owning something special but couldn’t justify the full cost. Through a controlled, technology-driven system, we provide equal opportunity for every participant, with verified winners and publicly recorded draws.
             </p>
