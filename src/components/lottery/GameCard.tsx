@@ -5,9 +5,9 @@ import { Progress } from "@/components/ui/progress"
 import { Button } from "@/components/ui/button"
 import Image from "next/image"
 import { PaymentSheet } from "./PaymentSheet"
-import { useState, useEffect } from "react"
+import { useState } from "react"
 import { PlaceHolderImages } from "@/lib/placeholder-images"
-import { Timer, Zap } from "lucide-react"
+import { Zap } from "lucide-react"
 
 interface GameCardProps {
   id: string;
@@ -16,37 +16,6 @@ interface GameCardProps {
   progress: number;
   image: string;
   prizeId?: string;
-}
-
-function CountdownTimer() {
-  const [timeLeft, setTimeLeft] = useState<string | null>(null);
-
-  useEffect(() => {
-    // Generate a pseudo-random countdown for the demo (5-12 minutes)
-    let totalSeconds = Math.floor(Math.random() * 420) + 300;
-    
-    const interval = setInterval(() => {
-      if (totalSeconds <= 0) {
-        clearInterval(interval);
-        return;
-      }
-      totalSeconds--;
-      const mins = Math.floor(totalSeconds / 60);
-      const secs = totalSeconds % 60;
-      setTimeLeft(`${mins.toString().padStart(2, '0')}:${secs.toString().padStart(2, '0')}`);
-    }, 1000);
-
-    return () => clearInterval(interval);
-  }, []);
-
-  if (!timeLeft) return <div className="h-4 w-12 bg-slate-100 animate-pulse rounded" />;
-
-  return (
-    <div className="flex items-center gap-1.5 text-destructive animate-pulse bg-destructive/5 px-2 py-1 rounded-md border border-destructive/10">
-      <Timer className="h-3 w-3" />
-      <span className="text-[10px] font-black tabular-nums">{timeLeft}</span>
-    </div>
-  );
 }
 
 export function GameCard({ id, title, price, progress, image, prizeId }: GameCardProps) {
@@ -82,7 +51,6 @@ export function GameCard({ id, title, price, progress, image, prizeId }: GameCar
         <div className="space-y-3">
           <div className="flex justify-between items-start gap-2">
             <h3 className="text-lg font-bold text-foreground mb-1 line-clamp-1">{title}</h3>
-            {isNearCompletion && <CountdownTimer />}
           </div>
 
           {isNearCompletion && (
