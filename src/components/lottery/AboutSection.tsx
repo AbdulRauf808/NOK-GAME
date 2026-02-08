@@ -1,4 +1,4 @@
-import { ShieldCheck, Info, ShieldAlert } from 'lucide-react';
+import { ShieldCheck, Info, ShieldAlert, Lock } from 'lucide-react';
 
 export function AboutSection() {
   return (
@@ -33,6 +33,13 @@ export function AboutSection() {
             <p className="text-[10px] text-muted-foreground">Live & Verified draws</p>
           </div>
         </div>
+      </div>
+
+      <div className="pt-2 border-t border-border/50 flex items-center gap-2">
+        <Lock className="h-3 w-3 text-muted-foreground" />
+        <p className="text-[10px] text-muted-foreground font-medium uppercase tracking-tight">
+          Your data is encrypted and never shared with third parties.
+        </p>
       </div>
     </div>
   );

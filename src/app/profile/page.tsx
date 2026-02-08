@@ -83,6 +83,13 @@ export default function ProfilePage() {
         </Button>
       </div>
 
+      <div className="my-8 flex items-center justify-center gap-2">
+        <ShieldCheck className="h-3 w-3 text-primary" />
+        <p className="text-[10px] text-muted-foreground font-bold uppercase tracking-widest text-center">
+          Your data is encrypted and never shared with third parties.
+        </p>
+      </div>
+
       <Footer />
 
       <p className="text-center text-[10px] text-muted-foreground uppercase tracking-widest font-normal mb-8">
