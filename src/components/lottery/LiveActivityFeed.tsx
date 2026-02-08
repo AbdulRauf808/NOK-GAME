@@ -30,23 +30,36 @@ export function LiveActivityFeed() {
   }, []);
 
   return (
-    <div className="flex items-center gap-3 px-4 py-3 bg-secondary/50 border border-border/40 rounded-2xl shadow-sm">
-      <div className="flex -space-x-2">
-        <div className="h-6 w-6 rounded-full bg-primary/20 flex items-center justify-center border-2 border-white shadow-sm">
-          <Zap className="h-3.5 w-3.5 text-primary" />
-        </div>
-        <div className="h-6 w-6 rounded-full bg-accent/20 flex items-center justify-center border-2 border-white shadow-sm">
-          <Users className="h-3.5 w-3.5 text-accent" />
+    <div className="flex items-center gap-4 px-5 py-4 bg-white border border-primary/10 rounded-[2rem] shadow-md relative overflow-hidden">
+      {/* Live Indicator */}
+      <div className="absolute top-0 right-0 p-3">
+        <div className="flex items-center gap-1.5 bg-primary/5 px-2 py-1 rounded-full border border-primary/10">
+          <div className="h-1.5 w-1.5 rounded-full bg-primary animate-pulse" />
+          <span className="text-[8px] font-black text-primary uppercase tracking-tighter">Live</span>
         </div>
       </div>
-      <div className="overflow-hidden h-5 flex-1 flex items-center">
+
+      <div className="flex -space-x-2.5">
+        <div className="h-10 w-10 rounded-2xl bg-primary/10 flex items-center justify-center border-2 border-white shadow-sm transition-transform hover:scale-110">
+          <Zap className="h-5 w-5 text-primary fill-primary/20" />
+        </div>
+        <div className="h-10 w-10 rounded-2xl bg-accent/10 flex items-center justify-center border-2 border-white shadow-sm transition-transform hover:scale-110">
+          <Users className="h-5 w-5 text-accent fill-accent/20" />
+        </div>
+      </div>
+
+      <div className="overflow-hidden h-6 flex-1 flex items-center">
         <p 
           className={cn(
-            "text-xs font-bold text-muted-foreground uppercase tracking-tight transition-all duration-500 transform",
-            isAnimate ? "translate-y-0 opacity-100" : "translate-y-4 opacity-0"
+            "text-sm font-bold text-foreground transition-all duration-500 transform",
+            isAnimate ? "translate-y-0 opacity-100" : "-translate-y-4 opacity-0"
           )}
         >
-          {activities[index]}
+          {activities[index].split(' ').map((word, i) => (
+            <span key={i} className={i === 0 ? "text-primary" : ""}>
+              {word}{' '}
+            </span>
+          ))}
         </p>
       </div>
     </div>
