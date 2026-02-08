@@ -1,13 +1,21 @@
 import {Bell, Plus, ArrowDownToLine, User, Lock, Video, Shield, FileText} from 'lucide-react';
 import {Button} from '@/components/ui/button';
+import Image from 'next/image';
 
 export function WalletHeader() {
   return (
     <div className="bg-gradient-to-br from-primary via-primary to-primary/80 animate-gradient-x pt-6 pb-28 px-4 rounded-b-[3rem] shadow-lg relative">
       {/* Top Brand Bar */}
       <div className="flex flex-col items-center">
-        <div className="h-10 w-10 bg-white rounded-xl flex items-center justify-center shadow-2xl mb-4 animate-in zoom-in-50 duration-500 rotate-3 hover:rotate-0 transition-transform">
-          <span className="text-primary font-black text-lg tracking-tighter">NOK</span>
+        <div className="mb-4 animate-in zoom-in-50 duration-500 hover:scale-105 transition-transform">
+          <Image 
+            src="https://picsum.photos/seed/nok-logo/200/80" 
+            alt="NOK Logo" 
+            width={100} 
+            height={40} 
+            className="h-10 w-auto object-contain brightness-0 invert"
+            data-ai-hint="logo"
+          />
         </div>
         
         <div className="w-full flex justify-between items-center px-2 mb-4">
