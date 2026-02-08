@@ -28,8 +28,8 @@ export default function ProfilePage() {
           <User className="h-8 w-8 text-primary" />
         </div>
         <div>
-          <h2 className="text-lg font-bold">Ahmad Khan</h2>
-          <p className="text-xs text-muted-foreground mb-1">ahmad.khan@email.com</p>
+          <h2 className="text-lg font-bold">John Miller</h2>
+          <p className="text-xs text-muted-foreground mb-1">john.miller@email.com</p>
           <Badge className="bg-primary/10 text-primary border-0 text-[10px] uppercase font-bold tracking-widest">
             VIP Level 2
           </Badge>

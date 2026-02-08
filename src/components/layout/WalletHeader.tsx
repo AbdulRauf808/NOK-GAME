@@ -17,7 +17,7 @@ export function WalletHeader() {
             </div>
             <div>
               <p className="text-primary-foreground/70 text-xs font-medium">Good Morning,</p>
-              <h1 className="text-primary-foreground text-xl font-bold leading-tight">Ahmad Khan</h1>
+              <h1 className="text-primary-foreground text-xl font-bold leading-tight">John Miller</h1>
             </div>
           </div>
           <div className="flex gap-2">
