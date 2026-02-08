@@ -5,13 +5,14 @@ import {GameList} from '@/components/lottery/GameList';
 import {BottomNav} from '@/components/layout/BottomNav';
 import {AboutSection} from '@/components/lottery/AboutSection';
 import {LiveActivityFeed} from '@/components/lottery/LiveActivityFeed';
+import {DrawArchive} from '@/components/lottery/DrawArchive';
 
 export default function Home() {
   return (
     <main className="min-h-screen bg-background">
       <WalletHeader />
       
-      <div className="px-4 space-y-8 mt-20">
+      <div className="px-4 space-y-8 mt-20 pb-12">
         <WinnerCarousel />
         
         <LiveActivityFeed />
@@ -28,6 +29,8 @@ export default function Home() {
           </div>
           <GameList />
         </div>
+
+        <DrawArchive />
 
         <AboutSection />
       </div>
