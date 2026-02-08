@@ -1,21 +1,17 @@
+'use client';
+
 import {Bell, Plus, ArrowDownToLine, User, Lock, Video, Shield, FileText} from 'lucide-react';
 import {Button} from '@/components/ui/button';
-import Image from 'next/image';
 
 export function WalletHeader() {
   return (
     <div className="bg-gradient-to-br from-primary via-primary to-primary/80 animate-gradient-x pt-6 pb-28 px-4 rounded-b-[3rem] shadow-lg relative">
       {/* Top Brand Bar */}
       <div className="flex flex-col items-center">
-        <div className="mb-4 animate-in zoom-in-50 duration-500 hover:scale-105 transition-transform">
-          <Image 
-            src="https://picsum.photos/seed/nok-logo/200/80" 
-            alt="NOK Logo" 
-            width={100} 
-            height={40} 
-            className="h-10 w-auto object-contain brightness-0 invert"
-            data-ai-hint="logo"
-          />
+        {/* Text-based Brand Logo */}
+        <div className="mb-4 animate-in zoom-in-50 duration-500 hover:scale-105 transition-transform flex flex-col items-center">
+          <h1 className="text-4xl font-black text-white tracking-tighter leading-none">NOK</h1>
+          <p className="text-[10px] font-bold text-white/60 uppercase tracking-[0.4em] -mt-1">No One Knows</p>
         </div>
         
         <div className="w-full flex justify-between items-center px-2 mb-4">
@@ -36,30 +32,30 @@ export function WalletHeader() {
           </div>
         </div>
 
-        {/* Enhanced Trust Strip - Single Row with Pill Designs */}
+        {/* Trust Strip - Unified Pills with Integrated Text */}
         <div className="w-full px-1 pt-4 border-t border-white/10">
           <div className="flex items-center gap-2 overflow-x-auto no-scrollbar py-1">
-            <div className="flex items-center gap-2 bg-white/15 backdrop-blur-lg rounded-2xl px-3 py-2 border border-white/10 shadow-sm transition-all hover:scale-105 active:scale-95 shrink-0">
-              <Lock className="h-3 w-3 text-white animate-pulse" />
-              <span className="text-[9px] font-black text-white uppercase tracking-widest">Secure</span>
+            <div className="flex items-center gap-2 bg-white/15 backdrop-blur-lg rounded-2xl px-4 py-2 border border-white/10 shadow-sm shrink-0">
+              <Lock className="h-3 w-3 text-white" />
+              <span className="text-[9px] font-black text-white uppercase tracking-widest">Secure Platform</span>
             </div>
             
-            <div className="flex items-center gap-2 bg-white/15 backdrop-blur-lg rounded-2xl px-3 py-2 border border-white/10 shadow-sm transition-all hover:scale-105 active:scale-95 shrink-0 relative">
+            <div className="flex items-center gap-2 bg-white/15 backdrop-blur-lg rounded-2xl px-4 py-2 border border-white/10 shadow-sm shrink-0">
               <div className="relative">
                 <Video className="h-3 w-3 text-red-400 fill-red-400/20" />
                 <div className="absolute -top-1 -right-1 h-1.5 w-1.5 bg-red-500 rounded-full animate-ping" />
               </div>
-              <span className="text-[9px] font-black text-white uppercase tracking-widest">Live</span>
+              <span className="text-[9px] font-black text-white uppercase tracking-widest">Live Draws</span>
             </div>
 
-            <div className="flex items-center gap-2 bg-white/15 backdrop-blur-lg rounded-2xl px-3 py-2 border border-white/10 shadow-sm transition-all hover:scale-105 active:scale-95 shrink-0">
-              <Shield className="h-3 w-3 text-white animate-bounce duration-[2000ms]" />
-              <span className="text-[9px] font-black text-white uppercase tracking-widest">KYC</span>
+            <div className="flex items-center gap-2 bg-white/15 backdrop-blur-lg rounded-2xl px-4 py-2 border border-white/10 shadow-sm shrink-0">
+              <Shield className="h-3 w-3 text-white" />
+              <span className="text-[9px] font-black text-white uppercase tracking-widest">KYC Verified</span>
             </div>
 
-            <div className="flex items-center gap-2 bg-white/15 backdrop-blur-lg rounded-2xl px-3 py-2 border border-white/10 shadow-sm transition-all hover:scale-105 active:scale-95 shrink-0">
-              <FileText className="h-3 w-3 text-white animate-pulse" />
-              <span className="text-[9px] font-black text-white uppercase tracking-widest">Legal</span>
+            <div className="flex items-center gap-2 bg-white/15 backdrop-blur-lg rounded-2xl px-4 py-2 border border-white/10 shadow-sm shrink-0">
+              <FileText className="h-3 w-3 text-white" />
+              <span className="text-[9px] font-black text-white uppercase tracking-widest">Legal compliant</span>
             </div>
           </div>
         </div>
