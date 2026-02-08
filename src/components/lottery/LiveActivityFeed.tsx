@@ -30,19 +30,19 @@ export function LiveActivityFeed() {
   }, []);
 
   return (
-    <div className="flex items-center gap-2 px-3 py-2 bg-secondary/50 border border-border/30 rounded-2xl">
-      <div className="flex -space-x-1.5">
-        <div className="h-5 w-5 rounded-full bg-primary/20 flex items-center justify-center border border-white">
-          <Zap className="h-3 w-3 text-primary" />
+    <div className="flex items-center gap-3 px-4 py-3 bg-secondary/50 border border-border/40 rounded-2xl shadow-sm">
+      <div className="flex -space-x-2">
+        <div className="h-6 w-6 rounded-full bg-primary/20 flex items-center justify-center border-2 border-white shadow-sm">
+          <Zap className="h-3.5 w-3.5 text-primary" />
         </div>
-        <div className="h-5 w-5 rounded-full bg-accent/20 flex items-center justify-center border border-white">
-          <Users className="h-3 w-3 text-accent" />
+        <div className="h-6 w-6 rounded-full bg-accent/20 flex items-center justify-center border-2 border-white shadow-sm">
+          <Users className="h-3.5 w-3.5 text-accent" />
         </div>
       </div>
-      <div className="overflow-hidden h-4 flex-1">
+      <div className="overflow-hidden h-5 flex-1 flex items-center">
         <p 
           className={cn(
-            "text-[10px] font-bold text-muted-foreground uppercase tracking-tight transition-all duration-500 transform",
+            "text-xs font-bold text-muted-foreground uppercase tracking-tight transition-all duration-500 transform",
             isAnimate ? "translate-y-0 opacity-100" : "translate-y-4 opacity-0"
           )}
         >
