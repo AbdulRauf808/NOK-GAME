@@ -2,19 +2,24 @@
 
 import {Bell, Plus, ArrowDownToLine, User, Lock, Video, Shield, FileText} from 'lucide-react';
 import {Button} from '@/components/ui/button';
+import Image from 'next/image';
 
 export function WalletHeader() {
   return (
     <div className="bg-gradient-to-br from-primary via-primary to-primary/80 animate-gradient-x pt-6 pb-28 px-4 rounded-b-[3rem] shadow-lg relative">
       {/* Top Brand Bar */}
       <div className="flex flex-col items-center">
-        {/* Designed Logo */}
+        {/* Logo Container */}
         <div className="mb-4 animate-in zoom-in-50 duration-500 hover:scale-105 transition-transform flex flex-col items-center">
-          <svg width="80" height="32" viewBox="0 0 100 40" fill="none" xmlns="http://www.w3.org/2000/svg" className="text-white mb-1">
-            <path d="M10 35V5L30 35V5" stroke="currentColor" strokeWidth="10" strokeLinecap="round" strokeLinejoin="round"/>
-            <circle cx="55" cy="20" r="15" stroke="currentColor" strokeWidth="10"/>
-            <path d="M80 5V35M80 20L95 5M80 20L95 35" stroke="currentColor" strokeWidth="10" strokeLinecap="round" strokeLinejoin="round"/>
-          </svg>
+          <div className="relative h-12 w-32 mb-1">
+            <Image 
+              src="/logo.png" 
+              alt="NOK Logo" 
+              fill
+              className="object-contain brightness-0 invert" 
+              priority
+            />
+          </div>
           <p className="text-[10px] font-bold text-white/60 uppercase tracking-[0.4em]">No One Knows</p>
         </div>
         
