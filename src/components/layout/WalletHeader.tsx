@@ -11,7 +11,7 @@ export function WalletHeader() {
       <div className="flex flex-col items-center">
         {/* Logo Container */}
         <div className="mb-4 animate-in zoom-in-50 duration-500 hover:scale-105 transition-transform flex flex-col items-center">
-          <div className="relative h-12 w-32 mb-1">
+          <div className="relative h-12 w-32">
             <Image 
               src="/logo.png" 
               alt="NOK Logo" 
@@ -20,7 +20,6 @@ export function WalletHeader() {
               priority
             />
           </div>
-          <p className="text-[10px] font-bold text-white/60 uppercase tracking-[0.4em]">No One Knows</p>
         </div>
         
         <div className="w-full flex justify-between items-center px-2 mb-4">
