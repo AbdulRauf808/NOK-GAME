@@ -8,10 +8,14 @@ export function WalletHeader() {
     <div className="bg-gradient-to-br from-primary via-primary to-primary/80 animate-gradient-x pt-6 pb-28 px-4 rounded-b-[3rem] shadow-lg relative">
       {/* Top Brand Bar */}
       <div className="flex flex-col items-center">
-        {/* Text-based Brand Logo */}
+        {/* Designed Logo */}
         <div className="mb-4 animate-in zoom-in-50 duration-500 hover:scale-105 transition-transform flex flex-col items-center">
-          <h1 className="text-4xl font-black text-white tracking-tighter leading-none">NOK</h1>
-          <p className="text-[10px] font-bold text-white/60 uppercase tracking-[0.4em] -mt-1">No One Knows</p>
+          <svg width="80" height="32" viewBox="0 0 100 40" fill="none" xmlns="http://www.w3.org/2000/svg" className="text-white mb-1">
+            <path d="M10 35V5L30 35V5" stroke="currentColor" strokeWidth="10" strokeLinecap="round" strokeLinejoin="round"/>
+            <circle cx="55" cy="20" r="15" stroke="currentColor" strokeWidth="10"/>
+            <path d="M80 5V35M80 20L95 5M80 20L95 35" stroke="currentColor" strokeWidth="10" strokeLinecap="round" strokeLinejoin="round"/>
+          </svg>
+          <p className="text-[10px] font-bold text-white/60 uppercase tracking-[0.4em]">No One Knows</p>
         </div>
         
         <div className="w-full flex justify-between items-center px-2 mb-4">
