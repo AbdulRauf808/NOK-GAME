@@ -2,7 +2,6 @@
 
 import {Bell, Plus, ArrowDownToLine, User, Lock, Video, Shield, FileText} from 'lucide-react';
 import {Button} from '@/components/ui/button';
-import Image from 'next/image';
 
 export function WalletHeader() {
   return (
@@ -11,15 +10,9 @@ export function WalletHeader() {
       <div className="flex flex-col items-center">
         {/* Logo Container */}
         <div className="mb-4 animate-in zoom-in-50 duration-500 hover:scale-105 transition-transform flex flex-col items-center">
-          <div className="relative h-12 w-32">
-            <Image 
-              src="/logo.png" 
-              alt="NOK Logo" 
-              fill
-              className="object-contain brightness-0 invert" 
-              priority
-            />
-          </div>
+          <span className="text-4xl font-black text-white tracking-tighter">
+            NOK
+          </span>
         </div>
         
         <div className="w-full flex justify-between items-center px-2 mb-4">
